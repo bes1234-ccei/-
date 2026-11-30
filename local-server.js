@@ -1,0 +1,4 @@
+// Local preview: `node local-server.js` (Node 20+)
+const http=require('http'),fs=require('fs'),path=require('path');const handler=require('./api/notices.js');
+const mime={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.json':'application/json; charset=utf-8','.csv':'text/csv; charset=utf-8'};
+http.createServer((req,res)=>{if(req.url.split('?')[0]==='/api/notices')return handler(req,res);let f=decodeURIComponent(req.url.split('?')[0]);if(f==='/')f='/index.html';const full=path.resolve(__dirname,'.'+f);if(!full.startsWith(__dirname+path.sep)||!fs.existsSync(full)||fs.statSync(full).isDirectory()){res.writeHead(404);return res.end('Not found')}res.setHeader('Content-Type',mime[path.extname(full)]||'application/octet-stream');fs.createReadStream(full).pipe(res)}).listen(3000,()=>console.log('http://localhost:3000'));

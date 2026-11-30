@@ -1,0 +1,14 @@
+[
+ {"name":"K-Startup","url":"https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do","note":"사업화 분야 / 기관 모집 별도 확인","type":"공공"},
+ {"name":"기업마당","url":"https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/list.do","note":"창업 분야","type":"공공"},
+ {"name":"서울경제진흥원(SBA)","url":"https://www.sba.seoul.kr/Pages/ContentsMenu/Company_Support.aspx?C=6FA70790-6677-EC11-80E8-9418827691E2","note":"사업공고","type":"공공"},
+ {"name":"한국콘텐츠진흥원(KOCCA)","url":"https://www.kocca.kr/kocca/pims/list.do?menuNo=204104","note":"지원사업 공고","type":"공공"},
+ {"name":"경기콘텐츠진흥원(GCA)","url":"https://www.gcon.or.kr/busiNotice?menuId=MENU02369","note":"사업공고","type":"공공"},
+ {"name":"서울캠퍼스타운","url":"https://campustown.seoul.go.kr/site/main/board/university_news/list","note":"대학별 공고","type":"공공"},
+ {"name":"인천스타트업파크","url":"https://startuppark.kr/user/business/list.do","note":"지역 사업공고","type":"공공"},
+ {"name":"이노브랜치","url":"https://innobranch.com/user/challenge/list","note":"Open Challenges","type":"민간"},
+ {"name":"이벤터스","url":"https://event-us.kr/","note":"이벤트/모집","type":"민간"},
+ {"name":"온오프믹스","url":"https://www.onoffmix.com/","note":"이벤트/모집","type":"민간"},
+ {"name":"제보수집","url":"","note":"창업지원기관·홍보담당기관 직접 제보","type":"수동"},
+ {"name":"기타수집","url":"","note":"소셜미디어 모니터링","type":"수동"}
+]
