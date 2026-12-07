@@ -21,7 +21,7 @@ module.exports = async function handler(req,res){
   const successes=settled.filter(x=>x.status==='fulfilled');
   if(!successes.length)return res.status(503).json({notices:[],error:'공개 검색 피드를 불러오지 못했습니다. 원문 채널에서 직접 확인하거나 CSV를 등록하세요.'});
   const map=new Map();successes.flatMap(x=>x.value).forEach(n=>{let key=n.title.toLowerCase().replace(/\s+/g,'');if(!map.has(key))map.set(key,n)});
-  const notices=[...map.values()].sort((a,b)=>new Date(b.publishedAt)-new Date(a.publishedAt)).slice(0,100);
+  const notices=[...map.values()].sort((a,b)=>new Date(b.publishedAt)-new Date(a.publishedAt));
   res.status(200).json({notices,fetchedAt:new Date().toISOString(),warning:'공개 RSS 검색으로 발견된 후보입니다. 접수 중 여부·마감일·기관 신청자격을 공식 공고문으로 반드시 검증하세요.',partial:successes.length<QUERIES.length});
  }catch(e){res.status(503).json({notices:[],error:String(e.message||e)})}
 }
